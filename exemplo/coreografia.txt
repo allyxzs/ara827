@@ -1,0 +1,9 @@
+Coreografia de demonstração do ARA 827 (a mesma de `./bin/ara827 demo`)
+Estilo: Contemporâneo · 96 BPM · semente 827 · 8 bailarinos
+Formação inicial: Círculo → final: V (ponta para a plateia)
+
+Para reproduzir e imprimir a folha de ensaio:
+  ./bin/ara827 demo
+  ./bin/ara827 sequencia --estilo contemporaneo --bpm 96 --frases 4 --semente 827 --folha
+  ./bin/ara827 formacao --tipo circulo --bailarinos 8
+  ./bin/ara827 formacao --tipo v --bailarinos 8
