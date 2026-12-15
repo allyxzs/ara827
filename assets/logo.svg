@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="14" y="14" width="212" height="150" rx="8" fill="#cfe0e6" stroke="#6b4423" stroke-width="10"/>
+  <line x1="85" y1="19" x2="85" y2="159" stroke="#93aeb8" stroke-width="3"/>
+  <line x1="155" y1="19" x2="155" y2="159" stroke="#93aeb8" stroke-width="3"/>
+  <path d="M30 150 L210 40" stroke="#eef6f8" stroke-width="14" opacity="0.55"/>
+  <!-- bailarina no espelho -->
+  <circle cx="120" cy="58" r="13" fill="#8a5a3b"/>
+  <circle cx="120" cy="42" r="7" fill="#4a3220"/>
+  <path d="M120 71 L118 112" stroke="#c0392b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M119 82 Q92 70 80 48" fill="none" stroke="#8a5a3b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M119 82 Q148 92 166 78" fill="none" stroke="#8a5a3b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M118 112 L104 150" stroke="#8a5a3b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M118 112 Q146 128 168 118" fill="none" stroke="#8a5a3b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96 108 Q120 96 144 108 L136 126 Q120 118 104 126 Z" fill="#e8b04b"/>
+  <!-- barra de balé -->
+  <rect x="24" y="168" width="192" height="10" rx="5" fill="#c98f4e" stroke="#8a5a2b" stroke-width="2"/>
+  <rect x="44" y="178" width="7" height="26" fill="#4c4c4c"/>
+  <rect x="189" y="178" width="7" height="26" fill="#4c4c4c"/>
+  <!-- assoalho -->
+  <rect x="14" y="204" width="212" height="24" fill="#c98f4e"/>
+  <path d="M14 204 L226 204 M50 204 L42 228 M95 204 L90 228 M140 204 L140 228 M185 204 L192 228" stroke="#a8733a" stroke-width="3"/>
+  <text x="120" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a3220">5 · 6 · 7 · 8</text>
+</svg>
